@@ -1,4 +1,10 @@
-# Hi there! 👋
+
+
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=1200&color=36BCF7&center=true&vCenter=true&width=350&lines=Hi+there!+%F0%9F%91%8B" alt="Hi there! 👋" />
+</h1>
+
+
 
 <p align="center">
   <a href="mailto:aryangupta6204@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>&nbsp;
