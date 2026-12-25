@@ -24,7 +24,7 @@
 ## 🚀 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,html,css,react,redux,bootstrap,sass,jquery,nodejs,express,django,mongodb,mysql,postgres,graphql,firebase,git,github,docker,kubernetes,linux&perline=12&size=24" width="100%" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,html,css,react,redux,bootstrap,sass,jquery,nodejs,express,django,mongodb,mysql,postgres,graphql,firebase,git,github,docker,kubernetes,linux&perline=12&size=20" width="100%" />
 </p>
 
 ---
