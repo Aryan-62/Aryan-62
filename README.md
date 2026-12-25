@@ -32,7 +32,7 @@
 ---
 
 <p align="center">
-  <sub>⚡ Building • Learning • Innovating</sub>
+  <sub> Building • Learning • Innovating🦕</sub>
 </p>
 
 
