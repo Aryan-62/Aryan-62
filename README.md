@@ -20,19 +20,19 @@
 - 📩 Reach me at **aryangupta6204@gmail.com**
 
 ---
-### 🚀 Tech Stack
 
-Languages
-<p align="center"> <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,html,css&perline=6" /> </p>
-Frontend
-<p align="center"> <img src="https://skillicons.dev/icons?i=react,redux,bootstrap,sass,jquery&perline=6" /> </p>
-Backend & Databases
-<p align="center"> <img src="https://skillicons.dev/icons?i=nodejs,express,django,mongodb,mysql,postgres,graphql,firebase&perline=8" /> </p>
-Tools & DevOps
-<p align="center"> <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux&perline=6" /> </p>
+## 🚀 Tech Stack
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=c,cpp,python,javascript,html,css,react,redux,bootstrap,sass,jquery,nodejs,express,django,mongodb,mysql,postgres,graphql,firebase,git,github,docker,kubernetes,linux&perline=8&size=48&theme=dark&bg=%23161b22&border=%23343b4a&radius=12&padding=12"
+    alt="My Tech Stack"
+  />
+</p>
 
 ---
 
 <p align="center">
-  <code>👨🏻‍💻 Feel free to explore my repos and connect with me!</code>
+  <sub>⚡ Building • Learning • Innovating</sub>
 </p>
+
