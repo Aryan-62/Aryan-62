@@ -21,11 +21,10 @@
 
 ---
 
-
 ## 🚀 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,html,css,react,redux,bootstrap,sass,jquery,nodejs,express,django,mongodb,mysql,postgres,graphql,firebase,git,github,docker,kubernetes,linux&perline=10&size=32" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,html,css,react,redux,bootstrap,sass,jquery,nodejs,express,django,mongodb,mysql,postgres,graphql,firebase,git,github,docker,kubernetes,linux&perline=12&size=32" width="100%" />
 </p>
 
 ---
@@ -34,4 +33,7 @@
   <sub>⚡ Building • Learning • Innovating</sub>
 </p>
 
+
+
+ 
 
