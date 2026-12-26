@@ -1,5 +1,6 @@
+<!-- Save as header.svg in your repo (or use raw.githubusercontent.com URL) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=header&text=Hi%20there!%20%F0%9F%91%8B&fontSize=36&fontColor=ffffff&animation=twinkling&customColorList=0,2,5,6" alt="Top wave banner" />
+  <img src="./header.svg" width="100%" alt="Header wave" />
 </p>
 
 <h1 align="center">
@@ -37,5 +38,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&animation=twinkling&customColorList=0,2,5,6" alt="Bottom wave banner" />
+  <img src="./footer.svg" width="100%" alt="Footer wave" />
 </p>
