@@ -1,11 +1,10 @@
-<!-- Save as header.svg in your repo (or use raw.githubusercontent.com URL) -->
-<p align="center">
-  <img src="./header.svg" width="100%" alt="Header wave" />
-</p>
+
 
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=1200&color=36BCF7&center=true&vCenter=true&width=350&lines=Hi+there!+%F0%9F%91%8B" alt="Hi there! 👋" />
 </h1>
+
+
 
 <p align="center">
   <a href="mailto:aryangupta6204@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>&nbsp;
@@ -14,16 +13,20 @@
   <a href="https://github.com/Aryan-62" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
+
+
+
 ---
 
 ### 👨‍💻 About Me 
 - 🚀 Comfortable with C, C++, Python, JavaScript, and DSA
 - 🌐 Building with React, Node.js, Express, and MongoDB/SQL on the web side
-- 📚 Currently exploring **Deep Learning, System Design, Cloud & DevOps**  
+- 📚 Currently exploring **Deep Learning,system Design, Cloud & DevOps**  
 - 🎯 Passionate about building scalable web apps and intelligent systems  
 - 📩 Reach me at **aryangupta6204@gmail.com**
 
 ---
+
 
 ## 🚀 Tech Stack
 
@@ -31,12 +34,14 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,html,css,react,redux,bootstrap,sass,jquery,nodejs,express,django,mongodb,mysql,postgres,graphql,firebase,git,github,docker,kubernetes,linux&perline=12&size=24" />
 </p>
 
+
 ---
 
 <p align="center">
-  <sub>Building • Learning • Innovating 🦕</sub>
+  <sub> Building • Learning • Innovating🦕</sub>
 </p>
 
-<p align="center">
-  <img src="./footer.svg" width="100%" alt="Footer wave" />
-</p>
+
+
+ 
+
